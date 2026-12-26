@@ -17,4 +17,7 @@ class VitrineController < ApplicationController
     def rgpd
     end
 
+    def login
+    end
+
 end
