@@ -1,5 +1,7 @@
 class VitrineController < ApplicationController
 
+    allow_unauthenticated_access only: [:index, :reglement, :staffs, :pilotes, :rgpd]
+
     def index
     end
 
