@@ -12,9 +12,6 @@ class VitrineController < ApplicationController
     def pilotes
     end
 
-    def rejoindre
-    end
-
     def rgpd
     end
 
