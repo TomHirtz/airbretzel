@@ -10,15 +10,5 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_26_135802) do
-  create_table "inscriptions", force: :cascade do |t|
-    t.integer "vid"
-    t.string "nom"
-    t.string "prenom"
-    t.string "email"
-    t.string "callsign"
-    t.string "password"
-    t.datetime "created_at", null: false
-    t.datetime "updated_at", null: false
-  end
+ActiveRecord::Schema[8.1].define(version: 0) do
 end
