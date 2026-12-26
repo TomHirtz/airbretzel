@@ -2,6 +2,13 @@ doctype html
 html 
     head   
         meta charset="utf-8"
-        title Air Bretzel 
+        title Air Bretzel
+        = stylesheet_link_tag "vitrine/index"
     body 
-        h1 Air Bretzel
+        div#container-h2
+            h2 = link_to "Règlement", reglement_path
+            h2 = link_to "Staffs", staffs_path
+            h2 = link_to "Nos pilotes", pilotes_path
+            h2 = link_to "Nous rejoindre", rejoindre_path
+            h2 = link_to "Politique RGPD", rgpd_path
+        h1 Bienvenue chez Air Bretzel !
